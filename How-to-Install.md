@@ -12,7 +12,7 @@ The pins on the programmer should be
 1. SCK
 1. GND
 
-plug the opposite jumper wires into the ICSP port like so where MISO is indicated with the number 1 and 5V is indicated with an arrow.
+plug the opposite jumper wires into the [standard ICSP port](https://www.arduino.cc/en/Tutorial/ArduinoISP) like so where MISO is indicated with the number 1 and 5V is indicated with an arrow.
 * MISO - 5V
 * SCK - MOSI
 * RST - GND
