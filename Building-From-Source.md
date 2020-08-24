@@ -18,7 +18,7 @@ Simply [add the platformio extension](https://marketplace.visualstudio.com/items
 ### Less Common: You're working on a command-line only environment such as Raspberry Pi OS Lite
 Install [platformio command-line application](https://docs.platformio.org/en/latest/core/installation.html#super-quick-mac-linux), and two vim addons with vundle, [neomake](https://vimawesome.com/plugin/neomake) and [neomake-platformio](https://vimawesome.com/plugin/neomake-platformio).
 
-## Step 3: Build
+## Step 3: Build & Upload
 How you build will depend on which environment you've set up. You can choose an environment that matches the programmer you're using to shorten the build time. Many common programmers were added to make uploading quick and easy for a variety of hardware. [Read more about programmers on the platformIO website](https://docs.platformio.org/en/latest/platforms/atmelavr.html?highlight=programmer#upload-using-programmer).
 
 ### The GUI way
