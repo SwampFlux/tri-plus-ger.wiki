@@ -9,4 +9,4 @@ The Tri-ger's tiny brain is called ATMega328. To reprogram that brain, you first
 
 Once you've got a programmer in hand, you can move on to the next step, [Building From Source](Building-From-Source). If you have no interest in customizing options, you can also just [flash the .hex Files](Flashing-hex-Files).
 
-If at any point you feel like Tri+ger is not for you, you can [restoring the factory firmware](Restoring-factory-Firmware).
+If at any point you feel like Tri+ger is not for you, you can [restore the factory firmware](Restoring-factory-Firmware).
