@@ -1,8 +1,12 @@
-Choose a release from [the releases page](https://github.com/MicroWrave/tri-plus-ger/releases)
 
-Each release will have "Assets" Download the .hex to your computer.
+## Step 1: Safely disconnect from power
+Unless you are experienced, disconnect the Tri-ger module from your Eurorack power rails before flashing.
 
-Make sure you have avrdude installed. The following will depend on what kind of programmer you own. `usbtiny` is just an example.
+## Download
+Choose a release from [the releases page](https://github.com/MicroWrave/tri-plus-ger/releases). Each release will have an "Assets" section. Download the .hex to your computer.
+
+## Flash via avrdude
+Make sure you have [avrdude](https://www.nongnu.org/avrdude/) installed. The following will depend on what kind of programmer you own. `usbtiny` is just an example.
 
 ```
 avrdude \
@@ -11,7 +15,16 @@ avrdude \
   -U flash:w:"tri-plus-ger.hex":i
 ```
 
-You can run `avrdude -c ?` for a full list of compatible programmers. Here's an example of the output
+## Restoring Factory Firmware
+To restore your Tri-ger to its original form
+1. [download the .hex files and restore shell script from the v0.0 release](https://github.com/MicroWrave/tri-plus-ger/releases/tag/v0.0).
+2. Navigate to the folder you downloaded files in terminal `cd ~/Downloads`
+2. Modify the `-c` flags to match [the USB to ICSP programmer you are using](https://www.nongnu.org/avrdude/user-manual/avrdude_4.html#Option-Descriptions).
+2. Give the script executable permission via `chmod 744 write-firmware.sh`)
+3. Run `./write-firmware.sh`
+
+## Example of avrdude list
+You can run `avrdude -c ?` for an up to date list of compatible programmers.
 
 ```
 Valid programmers are:
