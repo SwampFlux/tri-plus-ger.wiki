@@ -10,5 +10,5 @@ Once you've got a programmer in hand, you can move on to the next step. If you h
 If at any point you feel like Tri+ger is not for you, you can [restore the factory firmware](Flashing-hex-Files#Restoring-Factory-Firmware).
 
 ## For advanced users & developers
-Tri+ger has tweakable preferences. If you want access to these options or you are interested in developing the firmware further, an ICSP programmer with a power jumper is recommended. Leave the jumper connected to only the center pin so that now power is transfered over USB. Now you can [upload customized Tri+ger firmware from your text editor](Building-From-Source).
+Tri+ger has tweakable preferences. If you want access to these options or you are interested in developing the firmware further, an ICSP programmer with a power jumper is recommended. Leave the jumper connected to only the center pin so that **no power is transfered over USB**. Now you can [upload customized Tri+ger firmware from your text editor](Building-From-Source).
 ![Tri+ger loaded into Microsoft Visual Studio Code](development-environment.png)
